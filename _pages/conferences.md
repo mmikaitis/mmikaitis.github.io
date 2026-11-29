@@ -10,13 +10,23 @@ Upcoming:
 
 <ul>
 
+
+
+<li><a href="https://iciam2027.org">
+11th International Congress on Industrial and Applied Mathematics (ICIAM 2027)</a>. The Hague, The Netherlands. July, 2027
+</li>
+
 <li><a href="https://www.siam.org/conferences-events/siam-conferences/la27/">
 SIAM Conference on Applied Linear Algebra (LA27)</a>. Long Beach, California, U.S. May, 2027
 </li>
 
 <li><a href="https://www.siam.org/conferences-events/siam-conferences/cse27/">
 SIAM Conference on Computational Science and Engineering (CSE27)</a>. Pittsburgh, Pennsylvania, U.S. Feb., 2027.
-</li> 
+</li>
+
+<li><a href="https://www.hipeac.net/2027/glasgow/#/">
+HiPEAC 2027</a>. Glasgow, UK. Jan., 2027.
+</li>
 
 </ul>
 
