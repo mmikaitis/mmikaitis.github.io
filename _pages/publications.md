@@ -35,7 +35,7 @@ nav: true
 <li> <a href="https://dl.acm.org/doi/10.1145/3858628">Sharper Bounds on the Required Fixed-Point Precision for Emulating Floating-Point Matrix Multiplication</a> (with Massimiliano Fasi and Theo Mary). ACM Trans. Math. Software. Early view. Oct. 2026.
 </li>
 
-<li> <a href="https://arxiv.org/abs/2607.12915">Simulation of Custom-Precision OCP MX Block Floating-Point Formats and Arithmetic</a> (with Maliha Islam). arXiv:2607.12915 [cs.MS]. Jul. 2026. Accepted for IEEE HPEC 2026.
+<li> <a href="https://ieeexplore.ieee.org/document/11802153">Simulation of Custom-Precision OCP MX Block Floating-Point Formats and Arithmetic</a> (with Maliha Islam). 2026 IEEE High Perform. Extreme Comput. (HPEC), Sep. 2026.
 </li>
 
 <li> <a href="https://hal.science/hal-05561674">Probabilistic Error Analysis of Limited-Precision Stochastic Rounding: Horner’s Algorithm and Pairwise Summation</a> (with El-Mehdi El Arar, Massimiliano Fasi, and Silviu Ioan-Filip). hal-05561674. Mar. 2026. Accepted for the proceedings of ENUMATH 2025.
