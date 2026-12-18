@@ -29,7 +29,7 @@ nav: true
 
 <ul>
 
-<li> <a href="https://dl.acm.org/doi/10.1145/3860891">Accuracy of Mathematical Functions in Julia</a> (with M. Giordano and T. Rizyal). ACM. Trans. Math. Software. Early view. Oct. 2026.
+<li> <a href="https://dl.acm.org/doi/10.1145/3860891">Accuracy of Mathematical Functions in Julia</a> (with M. Giordano and T. Rizyal). ACM. Trans. Math. Software, 52:4. Dec. 2026.
 </li>
 
 <li> <a href="https://dl.acm.org/doi/10.1145/3858628">Sharper Bounds on the Required Fixed-Point Precision for Emulating Floating-Point Matrix Multiplication</a> (with Massimiliano Fasi and Theo Mary). ACM Trans. Math. Software. Early view. Oct. 2026.

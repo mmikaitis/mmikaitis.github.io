@@ -26,7 +26,7 @@ My research interests include: computer arithmetic, numerical linear algebra, hi
 
 Main programming and software skills: C, MATLAB, Python, CUDA, Verilog, ARM assembly, Git, LaTeX, Bash.
 
-[Scientific Computation Group seminar series](https://scicomp.leeds.ac.uk).
+[Scientific Computation Group](https://scicomp.leeds.ac.uk).
 
 [Leeds Mathematical Software and Hardware lab](https://github.com/north-numerical-computing).
 
